@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Especialidad Informática - EEST N°5 Amancio Williams</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Encabezado -->
+  <header>
+    <img src="logo-removebg-preview.png" alt="Logo Escuela Técnica N.º 5" class="logo">
+    <div>
+      <h1>Escuela Técnica N.º 5 "Amancio Williams"</h1>
+      <h2>Especialidad: Informática Profesional y Personal</h2>
+    </div>
+  </header>
+
+  <!-- Introducción -->
+  <section class="intro">
+    <h3>¿Por qué elegir la especialidad de Informática?</h3>
+    <p>
+      La carrera de <strong>Informática Profesional y Personal</strong> brinda una formación técnica y práctica en programación, redes, hardware y software. 
+      Se comienza a programar desde <strong>4.º año</strong> y el recorrido completo dura <strong>4 años</strong>. 
+      El egresado podrá brindar soporte técnico, mantener equipos y datos, desarrollar software y asesorar a usuarios.
+    </p>
+  </section>
+
+  <!-- Perfil -->
+  <section class="perfil">
+    <h3>Perfil del Técnico</h3>
+    <ul>
+      <li>Brindar soporte a usuarios y resolver problemas técnicos frecuentes.</li>
+      <li>Instalar y configurar hardware, software y redes de baja complejidad.</li>
+      <li>Mantener y proteger datos mediante copias de seguridad y antivirus.</li>
+      <li>Desarrollar y adaptar programas informáticos según necesidades.</li>
+      <li>Asesorar en la compra y venta de servicios y productos informáticos.</li>
+      <li>Autogestionar proyectos o emprendimientos propios en informática.</li>
+    </ul>
+  </section>
+
+  <!-- Plan de estudios -->
+  <section class="plan">
+    <h3>Plan de Estudios</h3>
+    <p>Hacé clic en cada año para ver las materias con su descripción.</p>
+
+    <div class="accordion">
+      <button class="accordion-btn">4.º Año</button>
+      <div class="accordion-content materias">
+        <div class="card">
+          <h3>Programación I</h3>
+          <p>Introducción a algoritmos y estructuras básicas.</p>
+          <button class="btn" onclick="toggleExtra(this)">Ver más</button>
+          <div class="extra">Se enseña lógica de programación, pseudocódigo y fundamentos en Python.</div>
+        </div>
+        <div class="card">
+          <h3>Laboratorio de Hardware</h3>
+          <p>Armado y mantenimiento de computadoras.</p>
+          <button class="btn" onclick="toggleExtra(this)">Ver más</button>
+          <div class="extra">Montaje de PCs, diagnóstico de fallas y reparación de equipos.</div>
+        </div>
+        <div class="card">
+          <h3>Sistemas Operativos</h3>
+          <p>Uso e instalación de sistemas.</p>
+          <button class="btn" onclick="toggleExtra(this)">Ver más</button>
+          <div class="extra">Linux, Windows y gestión básica de recursos del sistema.</div>
+        </div>
+        <div class="card">
+          <h3>Redes I</h3>
+          <p>Fundamentos de redes de computadoras.</p>
+          <button class="btn" onclick="toggleExtra(this)">Ver más</button>
+          <div class="extra">Topologías, direccionamiento IP y configuración inicial.</div>
+        </div>
+      </div>
+
+      <button class="accordion-btn">5.º Año</button>
+      <div class="accordion-content materias">
+        <div class="card">
+          <h3>Programación II</h3>
+          <p>Programación orientada a objetos.</p>
+          <button class="btn" onclick="toggleExtra(this)">Ver más</button>
+          <div class="extra">Clases, herencia, polimorfismo y proyectos prácticos en Java.</div>
+        </div>
+        <div class="card">
+          <h3>Bases de Datos</h3>
+          <p>Modelado y consulta de datos.</p>
+          <button class="btn" onclick="toggleExtra(this)">Ver más</button>
+          <div class="extra">Uso de SQL, normalización y diseño de bases relacionales.</div>
+        </div>
+        <div class="card">
+          <h3>Redes II</h3>
+          <p>Avances en comunicación de datos.</p>
+          <button class="btn" onclick="toggleExtra(this)">Ver más</button>
+          <div class="extra">Configuración de switches, routers y protocolos de enrutamiento.</div>
+        </div>
+      </div>
+
+      <button class="accordion-btn">6.º Año</button>
+      <div class="accordion-content materias">
+        <div class="card">
+          <h3>Desarrollo Web</h3>
+          <p>Creación de páginas y aplicaciones web.</p>
+          <button class="btn" onclick="toggleExtra(this)">Ver más</button>
+          <div class="extra">HTML, CSS, JavaScript y frameworks modernos.</div>
+        </div>
+        <div class="card">
+          <h3>Seguridad Informática</h3>
+          <p>Protección de sistemas y datos.</p>
+          <button class="btn" onclick="toggleExtra(this)">Ver más</button>
+          <div class="extra">Malware, firewalls, políticas de seguridad y ética digital.</div>
+        </div>
+      </div>
+
+      <button class="accordion-btn">7.º Año</button>
+      <div class="accordion-content materias">
+        <div class="card">
+          <h3>Prácticas Profesionalizantes</h3>
+          <p>Experiencia en entornos reales.</p>
+          <button class="btn" onclick="toggleExtra(this)">Ver más</button>
+          <div class="extra">Proyectos en empresas, ONGs o desarrollos para la comunidad.</div>
+        </div>
+        <div class="card">
+          <h3>Gestión de Proyectos</h3>
+          <p>Planificación y desarrollo en equipo.</p>
+          <button class="btn" onclick="toggleExtra(this)">Ver más</button>
+          <div class="extra">Metodologías ágiles, SCRUM y liderazgo en informática.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonios -->
+  <section class="testimonios">
+    <h3>Lo que dicen nuestros alumnos</h3>
+    <div id="testimonios-container">
+      <p class="testimonio">"Gracias a la especialidad conseguí una pasantía en una empresa local." — Sofía</p>
+      <p class="testimonio">"Los proyectos nos prepararon para entrevistas reales." — Mateo</p>
+      <p class="testimonio">"La carrera me ayudó a decidir estudiar Ingeniería en Sistemas." — Valentina</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Escuela Técnica N.º 5 "Amancio Williams" — Especialidad Informática</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
